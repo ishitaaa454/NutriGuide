@@ -1,0 +1,97 @@
+{
+  "bmi_categories": {
+    "Underweight": {
+      "focus": "Calorie-dense, nutrient-rich foods",
+      "meal_distribution": {
+        "breakfast": 0.25,
+        "lunch": 0.35,
+        "dinner": 0.30,
+        "snacks": 0.10
+      }
+    },
+    "Normal": {
+      "focus": "Balanced nutrition, maintain healthy weight",
+      "meal_distribution": {
+        "breakfast": 0.25,
+        "lunch": 0.35,
+        "dinner": 0.30,
+        "snacks": 0.10
+      }
+    },
+    "Overweight": {
+      "focus": "High fiber, low calorie density, portion control",
+      "meal_distribution": {
+        "breakfast": 0.30,
+        "lunch": 0.35,
+        "dinner": 0.25,
+        "snacks": 0.10
+      }
+    },
+    "Obese": {
+      "focus": "Low calorie, high nutrition, regular meals",
+      "meal_distribution": {
+        "breakfast": 0.30,
+        "lunch": 0.35,
+        "dinner": 0.25,
+        "snacks": 0.10
+      }
+    }
+  },
+  "goals": {
+    "Lose weight": {
+      "calorie_adjustment": -500,
+      "focus_foods": ["High fiber", "Low calorie density", "Lean proteins"],
+      "avoid": ["Sugary drinks", "Processed foods", "High-fat snacks"]
+    },
+    "Maintain weight": {
+      "calorie_adjustment": 0,
+      "focus_foods": ["Balanced meals", "Regular portions", "Variety"],
+      "avoid": ["Excessive calories", "Unhealthy snacks"]
+    },
+    "Gain weight": {
+      "calorie_adjustment": 300,
+      "focus_foods": ["Calorie-dense foods", "Healthy fats", "Protein-rich"],
+      "avoid": ["Empty calories", "Junk food"]
+    }
+  },
+  "medical_conditions": {
+    "Diabetes": {
+      "focus": "Low glycemic index foods, controlled carbs",
+      "recommended": ["Whole grains", "Non-starchy vegetables", "Lean proteins", "Healthy fats"],
+      "avoid": ["Sugary foods", "Refined carbs", "Sweetened beverages", "High-sugar fruits"],
+      "meal_timing": "Regular meals, avoid skipping"
+    },
+    "Hypertension": {
+      "focus": "Low sodium, high potassium, heart-healthy",
+      "recommended": ["Fresh vegetables", "Fruits", "Whole grains", "Lean proteins"],
+      "avoid": ["High-sodium foods", "Processed foods", "Canned foods", "Excessive salt"],
+      "meal_timing": "Regular meals"
+    },
+    "High cholesterol": {
+      "focus": "Low saturated fat, high fiber, heart-healthy",
+      "recommended": ["Oats", "Nuts", "Fish", "Vegetables", "Whole grains"],
+      "avoid": ["Trans fats", "Saturated fats", "Fried foods", "Processed meats"],
+      "meal_timing": "Regular meals"
+    },
+    "None": {
+      "focus": "Balanced nutrition",
+      "recommended": ["Variety of foods", "Whole foods", "Balanced meals"],
+      "avoid": ["Excessive processed foods"],
+      "meal_timing": "Regular meals"
+    }
+  },
+  "dietary_preferences": {
+    "Vegetarian": {
+      "protein_sources": ["Lentils", "Chickpeas", "Tofu", "Greek yogurt", "Eggs", "Nuts"],
+      "avoid": ["Meat", "Fish", "Poultry"]
+    },
+    "Non-vegetarian": {
+      "protein_sources": ["Chicken", "Fish", "Eggs", "Lean meats"],
+      "avoid": []
+    },
+    "Vegan": {
+      "protein_sources": ["Lentils", "Chickpeas", "Tofu", "Quinoa", "Nuts", "Seeds"],
+      "avoid": ["All animal products", "Dairy", "Eggs"]
+    }
+  }
+}

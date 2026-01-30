@@ -1,0 +1,32 @@
+meal_type,food_item,calories_per_100g,category,dietary_preference,medical_condition_suitable
+Breakfast,Oats,389,Grains,Vegetarian,All
+Breakfast,Whole wheat bread,247,Grains,Vegetarian,All
+Breakfast,Eggs,155,Protein,Non-vegetarian,All
+Breakfast,Greek yogurt,59,Protein,Vegetarian,All
+Breakfast,Fruits (apple/banana),52,Fruits,Vegetarian,All
+Breakfast,Scrambled tofu,144,Protein,Vegan,All
+Breakfast,Almond milk,17,Beverages,Vegan,All
+Breakfast,Quinoa,368,Grains,Vegan,All
+Lunch,Brown rice,111,Grains,Vegetarian,All
+Lunch,Chicken breast,165,Protein,Non-vegetarian,All
+Lunch,Lentils,116,Protein,Vegetarian,All
+Lunch,Mixed vegetables,65,Vegetables,Vegetarian,All
+Lunch,Salmon,208,Protein,Non-vegetarian,All
+Lunch,Chickpeas,164,Protein,Vegetarian,All
+Lunch,Tofu,76,Protein,Vegan,All
+Lunch,Sweet potato,86,Vegetables,Vegetarian,All
+Dinner,Grilled fish,206,Protein,Non-vegetarian,All
+Dinner,Vegetable soup,34,Vegetables,Vegetarian,All
+Dinner,Salad greens,20,Vegetables,Vegetarian,All
+Dinner,Grilled chicken,165,Protein,Non-vegetarian,All
+Dinner,Steamed vegetables,35,Vegetables,Vegetarian,All
+Dinner,Lentil soup,116,Protein,Vegetarian,All
+Dinner,Quinoa bowl,368,Grains,Vegan,All
+Dinner,Stir-fried tofu,144,Protein,Vegan,All
+Snacks,Nuts (almonds),579,Protein,Vegetarian,All
+Snacks,Fresh fruits,52,Fruits,Vegetarian,All
+Snacks,Yogurt,59,Protein,Vegetarian,All
+Snacks,Protein shake,100,Protein,Vegetarian,All
+Snacks,Vegetable sticks,20,Vegetables,Vegetarian,All
+Snacks,Hummus,166,Protein,Vegetarian,All
+Snacks,Rice cakes,387,Grains,Vegetarian,All

@@ -1,0 +1,3 @@
+"""
+NutriGuide AI - UI Package
+"""
